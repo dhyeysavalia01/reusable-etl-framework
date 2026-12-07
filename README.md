@@ -108,7 +108,7 @@ reusable-etl-framework/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/dhyeysavalia01/reusable-etl-framework
 
 cd reusable-etl-framework
 ```
